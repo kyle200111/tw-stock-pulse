@@ -1,0 +1,61 @@
+{
+  "fetchedDate": "2027-01-01",
+  "rows": [
+    {
+      "date": "2024-12-31",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.06,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.83,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.36,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.43,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 1.89,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.85,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 3.03,
+      "origin_name": "基本每股盈餘"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3014",
+      "type": "EPS",
+      "value": 2.68,
+      "origin_name": "基本每股盈餘"
+    }
+  ]
+}
